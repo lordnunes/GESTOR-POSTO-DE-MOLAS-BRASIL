@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#111111">
+<title>Posto de Molas Brasil | Gestão</title>
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Molas Brasil">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand"><div class="brand-mark">PM</div><div><strong>POSTO DE MOLAS BRASIL</strong><small>GESTÃO DA OFICINA</small></div></div>
+    <nav>
+      <button class="nav-item active" data-page="dashboard">▦ <span>Painel geral</span></button>
+      <button class="nav-item" data-page="vehicles">🚚 <span>Veículos</span></button>
+      <button class="nav-item" data-page="services">🛠 <span>Ordens de serviço</span></button>
+      <button class="nav-item" data-page="finance">💰 <span>Financeiro</span></button>
+      <button class="nav-item" data-page="history">◷ <span>Histórico</span></button>
+      <button class="nav-item" data-page="settings">⚙ <span>Configurações</span></button>
+    </nav>
+    <div class="sidebar-foot"><span class="online-dot"></span> Versão inicial · modo local</div>
+  </aside>
+  <main class="main">
+    <header class="topbar">
+      <button class="mobile-menu" id="menuBtn" aria-label="Abrir menu">☰</button>
+      <div><div class="eyebrow" id="today"></div><h1 id="pageTitle">Painel geral</h1></div>
+      <div class="top-actions"><span class="user-pill">● Administrador</span></div>
+    </header>
+    <div class="install-banner" id="installBanner" hidden>
+      <div><strong>Instalar o app no celular</strong><span id="installText"></span></div>
+      <div class="install-actions"><button class="btn" id="installBtn" hidden>Instalar</button><button class="btn ghost" id="installDismiss">Agora não</button></div>
+    </div>
+    <section id="pageContent"></section>
+    <footer>Posto de Molas · Sistema interno de gestão <span>Seus dados ficam neste navegador nesta versão inicial.</span></footer>
+  </main>
+</div>
+<div class="modal-backdrop" id="modalBackdrop" hidden>
+  <div class="modal" role="dialog" aria-modal="true">
+    <div class="modal-head"><h2 id="modalTitle">Novo cadastro</h2><button class="icon-btn" id="closeModal">✕</button></div>
+    <div id="modalBody"></div>
+  </div>
+</div>
+<nav class="bottom-nav" id="bottomNav" aria-label="Navegação principal">
+  <button data-page="dashboard"><i>▦</i><span>Painel</span></button>
+  <button data-page="vehicles"><i>🚚</i><span>Veículos</span></button>
+  <button data-page="services"><i>🛠</i><span>OS</span></button>
+  <button data-page="finance"><i>💰</i><span>Financeiro</span></button>
+  <button id="moreBtn"><i>☰</i><span>Mais</span></button>
+</nav>
+<button class="fab" id="fab" aria-label="Adicionar" hidden>＋</button>
+<div class="sidebar-overlay" id="sidebarOverlay"></div>
+<div class="toast" id="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>
