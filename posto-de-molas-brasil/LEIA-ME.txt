@@ -12,6 +12,14 @@
 - Busca de veículos, histórico e exportação de backup JSON.
 - Layout adaptável para computador e celular.
 
+## Instalar no celular (Android e iPhone/iPad)
+Publique primeiro em HTTPS (Netlify). Depois:
+- Android (Chrome): abra o endereço, toque em "Instalar" no aviso do app (ou menu ⋮ > "Instalar app").
+- iPhone/iPad (Safari — precisa ser o Safari): toque em Compartilhar (⬆︎) > "Adicionar à Tela de Início".
+O app abre em tela cheia, com ícone próprio, e o painel funciona offline depois do primeiro acesso.
+Ao atualizar os arquivos no Netlify, feche e reabra o app para receber a nova versão.
+Observação: os dados ainda ficam só no aparelho (localStorage). Celular e computador NÃO sincronizam até integrar o Supabase.
+
 ## Limitação importante
 Esta é uma demonstração funcional local. Os dados ficam no `localStorage` do navegador e **não são compartilhados** entre dispositivos ou funcionários. Não use com dados reais ou sensíveis de clientes até configurar autenticação e banco de dados.
 
