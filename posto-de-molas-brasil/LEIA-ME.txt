@@ -1,0 +1,28 @@
+# Posto de Molas Brasil — Gestão (versão inicial)
+
+## Como testar
+1. Extraia o ZIP.
+2. Abra `index.html` no navegador (Chrome/Edge).
+3. Use o menu lateral para registrar veículos, ordens de serviço e lançamentos financeiros.
+
+## O que funciona nesta versão
+- Cadastro e edição de veículos, entrada e registro de saída.
+- Cadastro de ordens de serviço e atualização de status do veículo.
+- Lançamentos de receitas e despesas, com saldo calculado.
+- Busca de veículos, histórico e exportação de backup JSON.
+- Layout adaptável para computador e celular.
+
+## Limitação importante
+Esta é uma demonstração funcional local. Os dados ficam no `localStorage` do navegador e **não são compartilhados** entre dispositivos ou funcionários. Não use com dados reais ou sensíveis de clientes até configurar autenticação e banco de dados.
+
+## Publicar no Netlify
+Arraste a pasta extraída (ou seu conteúdo) para o deploy manual do Netlify. Para PWA/Service Worker, abra pelo endereço HTTPS publicado, não pelo arquivo local.
+
+## Próxima etapa: Supabase
+- Crie um projeto Supabase.
+- Revise e execute `supabase-schema.sql`.
+- Configure autenticação por funcionário, perfis e políticas RLS.
+- Integre o cliente Supabase no app; mantenha a chave `service_role` somente no servidor.
+- Teste permissões antes de cadastrar dados reais.
+
+O SQL é uma estrutura inicial e ainda precisa de políticas RLS específicas antes de produção.
