@@ -1,9 +1,0 @@
-{
-  "name": "Posto de Molas Brasil - Gestão",
-  "short_name": "Molas Brasil",
-  "start_url": "./",
-  "display": "standalone",
-  "background_color": "#f3f4f6",
-  "theme_color": "#111111",
-  "icons": []
-}
